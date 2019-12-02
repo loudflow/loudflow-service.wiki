@@ -4,6 +4,6 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick navigation
 
-| [About Loudflow](about) | [Getting Started](getting-started) | [Technical Documentation](documentation) |
+| [About Loudflow](About: Overview) | [Getting Started](Getting-Started: Setup) | [Technical Documentation](Documentation: Overview) |
 |----------------------------|-------------------------------|---------------------------|
 | Introducing Loudflow - why, what, how, ... | A step-by-step guide to using Loudflow | Detailed technical documentation on Loudflow |
