@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**LOUDFLOW SETUP GUIDE**]
+[**HOME**](Home) > **GETTING STARTED**
 
 **Setup Loudflow**
 

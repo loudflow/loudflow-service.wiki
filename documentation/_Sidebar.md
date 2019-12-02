@@ -1,3 +1,3 @@
-[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**]
+[**HOME**](Home) » **DOCUMENTATION**
 
 ...
