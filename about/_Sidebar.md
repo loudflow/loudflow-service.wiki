@@ -1,4 +1,4 @@
-[**HOME**](Home) » **ABOUT LOUDFLOW**
+[**HOME**](Home) » **ABOUT**
 
 **Introduction**  
 - [Loudflow overview](Overview)  
