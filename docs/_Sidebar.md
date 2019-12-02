@@ -1,3 +1,0 @@
-[**HOME**](../home.md) » [**TECHNICAL DOCUMENTATION**](docs.md)
-
-...

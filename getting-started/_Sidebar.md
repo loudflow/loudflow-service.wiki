@@ -1,6 +1,6 @@
-[**HOME**](../home.md) > [**LOUDFLOW SETUP GUIDE**](setup.md)
+[**HOME**](Home) > [**LOUDFLOW SETUP GUIDE**]
 
-[**Setup Loudflow**](setup.md)
+[**Setup Loudflow**]
 
 - [Step 1: Setup a World]
 - [Step 2: Setup a Simulation]
