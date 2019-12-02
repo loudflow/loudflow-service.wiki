@@ -1,3 +1,3 @@
-[[Home]] *|* [[About|About::Overview]] *|*
-[[Getting Started|Getting-Started::Setup]] *|*
-[[Documentation|Documentation::Overview]] *|* Copyright &copy; 2019 FarSimple Oy.
+[[Home]] *|* [[About|AboutOverview]] *|*
+[[Getting Started|GettingStartedSetup]] *|*
+[[Documentation|DocumentationOverview]] *|* Copyright &copy; 2019 FarSimple Oy.
