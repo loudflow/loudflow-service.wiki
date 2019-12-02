@@ -1,6 +1,6 @@
 [**HOME**](Home) > [**LOUDFLOW SETUP GUIDE**]
 
-[**Setup Loudflow**]
+**Setup Loudflow**
 
 - [Step 1: Setup a World]
 - [Step 2: Setup a Simulation]

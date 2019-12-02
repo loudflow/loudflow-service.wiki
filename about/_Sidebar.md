@@ -1,10 +1,10 @@
 **ABOUT LOUDFLOW** 
 
 **Introduction**  
-- [Loudflow overview](About-Overview)  
+- [Loudflow overview](Overview)  
 - [[Technical architecture|Technical-architecture]]  
 - [[Developer FAQ]]  
-- [Roadmap](About-Roadmap)  
+- [Roadmap](Roadmap)  
 
 **External resources**  
 
